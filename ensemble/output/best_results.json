@@ -1,0 +1,2702 @@
+[
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.576700039113366
+        ],
+        "bass": [
+            "SCNet Large",
+            21.410097964755273
+        ],
+        "drums": [
+            "SCNet Large",
+            5.4457583665050855
+        ],
+        "other": [
+            "SCNet Large",
+            12.605817338647782
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            8.44890517045254
+        ],
+        "bass": [
+            "SCNet Large",
+            14.427832131748769
+        ],
+        "drums": [
+            "SCNet Large",
+            9.71087376118064
+        ],
+        "other": [
+            "SCNet Large",
+            9.702060872214897
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            13.233759282026805
+        ],
+        "bass": [
+            "SCNet Large",
+            15.186714425624608
+        ],
+        "drums": [
+            "SCNet Large",
+            14.834315739652325
+        ],
+        "other": [
+            "SCNet Large",
+            10.266386646793777
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            9.266372111032059
+        ],
+        "bass": [
+            "SCNet Large",
+            13.348425807241613
+        ],
+        "drums": [
+            "SCNet Large",
+            12.108728833901473
+        ],
+        "other": [
+            "SCNet Large",
+            6.257251595943766
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.029259465820932
+        ],
+        "bass": [
+            "SCNet Large",
+            14.286155835332657
+        ],
+        "drums": [
+            "SCNet Large",
+            12.095486242279891
+        ],
+        "other": [
+            "SCNet Large",
+            9.303022849523824
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.551170410940232
+        ],
+        "bass": [
+            "SCNet Large",
+            10.903263686153482
+        ],
+        "drums": [
+            "SCNet Large",
+            11.23474050009246
+        ],
+        "other": [
+            "SCNet Large",
+            8.809088091666851
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.310107154772371
+        ],
+        "bass": [
+            "SCNet Large",
+            18.560937298789216
+        ],
+        "drums": [
+            "SCNet Large",
+            11.859247327804177
+        ],
+        "other": [
+            "SCNet Large",
+            9.693383531342528
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.238625624218257
+        ],
+        "bass": [
+            "SCNet Large",
+            18.54138988335332
+        ],
+        "drums": [
+            "SCNet Large",
+            11.81486326876394
+        ],
+        "other": [
+            "SCNet Large",
+            9.590756110501117
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            15.324141068858273
+        ],
+        "bass": [
+            "SCNet Large",
+            13.00168223650209
+        ],
+        "drums": [
+            "SCNet Large",
+            10.859109587213258
+        ],
+        "other": [
+            "SCNet Large",
+            15.24000998328875
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.07383944279335
+        ],
+        "bass": [
+            "SCNet Large",
+            14.219396434025429
+        ],
+        "drums": [
+            "SCNet Large",
+            11.72597525924774
+        ],
+        "other": [
+            "SCNet Large",
+            10.424429873653025
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            17.912713361053076
+        ],
+        "bass": [
+            "SCNet Large",
+            14.12378200241725
+        ],
+        "drums": [
+            "SCNet Large",
+            14.755116933080686
+        ],
+        "other": [
+            "SCNet Large",
+            14.833889807735439
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.632713901060772
+        ],
+        "bass": [
+            "SCNet Large",
+            11.59427227006135
+        ],
+        "drums": [
+            "SCNet Large",
+            14.528199027653496
+        ],
+        "other": [
+            "SCNet Large",
+            7.676434236586073
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.967906636380313
+        ],
+        "bass": [
+            "SCNet Large",
+            17.06304530977086
+        ],
+        "drums": [
+            "SCNet Large",
+            8.208704170510556
+        ],
+        "other": [
+            "SCNet Large",
+            10.513905339010151
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.005091868523738
+        ],
+        "bass": [
+            "SCNet Large",
+            14.152680790668331
+        ],
+        "drums": [
+            "SCNet Large",
+            13.18803996909371
+        ],
+        "other": [
+            "SCNet",
+            7.46578607058333
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            7.576311782115059
+        ],
+        "bass": [
+            "SCNet Large",
+            18.026048365766353
+        ],
+        "drums": [
+            "SCNet Large",
+            9.126700279259147
+        ],
+        "other": [
+            "SCNet Large",
+            10.184722241785211
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.596130715192208
+        ],
+        "bass": [
+            "SCNet Large",
+            10.660932858939296
+        ],
+        "drums": [
+            "SCNet Large",
+            13.56127421125555
+        ],
+        "other": [
+            "SCNet Large",
+            10.883613486175616
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.820254855103325
+        ],
+        "bass": [
+            "SCNet Large",
+            14.521230679202512
+        ],
+        "drums": [
+            "SCNet Large",
+            15.0629363871463
+        ],
+        "other": [
+            "SCNet Large",
+            10.662280363393553
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            12.63384317616872
+        ],
+        "bass": [
+            "SCNet Large",
+            17.768097846174808
+        ],
+        "drums": [
+            "SCNet Large",
+            3.678978574757009
+        ],
+        "other": [
+            "SCNet Large",
+            15.804502836728826
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            8.755782418529783
+        ],
+        "bass": [
+            "SCNet Large",
+            18.12544496563318
+        ],
+        "drums": [
+            "SCNet Large",
+            11.465759652376056
+        ],
+        "other": [
+            "SCNet Large",
+            9.985916651765182
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            14.61379472855594
+        ],
+        "bass": [
+            "SCNet Large",
+            15.953657562508415
+        ],
+        "drums": [
+            "SCNet Large",
+            12.683954009046046
+        ],
+        "other": [
+            "SCNet Large",
+            10.797809255917965
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.305023361357943
+        ],
+        "bass": [
+            "SCNet Large",
+            21.31312469437683
+        ],
+        "drums": [
+            "SCNet Large",
+            13.449459580041417
+        ],
+        "other": [
+            "SCNet Large",
+            11.431892092504036
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.67935485766818
+        ],
+        "bass": [
+            "SCNet Large",
+            15.925526343332132
+        ],
+        "drums": [
+            "SCNet Large",
+            12.949429489289848
+        ],
+        "other": [
+            "SCNet Large",
+            20.021516463370965
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            3.345712675903933
+        ],
+        "bass": [
+            "SCNet Large",
+            5.833459876106182
+        ],
+        "drums": [
+            "SCNet Large",
+            11.47405501077211
+        ],
+        "other": [
+            "SCNet Large",
+            6.200717211099072
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            11.645778703766078
+        ],
+        "bass": [
+            "SCNet Large",
+            13.358923356629852
+        ],
+        "drums": [
+            "SCNet Large",
+            7.704954513872785
+        ],
+        "other": [
+            "SCNet Large",
+            8.990241780742167
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.269355784040929
+        ],
+        "bass": [
+            "SCNet Large",
+            10.904613266307221
+        ],
+        "drums": [
+            "SCNet Large",
+            12.612680494051043
+        ],
+        "other": [
+            "SCNet Large",
+            5.849866176017947
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            12.131249855096538
+        ],
+        "bass": [
+            "SCNet Large",
+            16.363371369979944
+        ],
+        "drums": [
+            "SCNet Large",
+            13.779656365823445
+        ],
+        "other": [
+            "SCNet Large",
+            13.53183010759044
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            14.869407761344453
+        ],
+        "bass": [
+            "SCNet Large",
+            16.637513079064504
+        ],
+        "drums": [
+            "SCNet Large",
+            11.590785501419951
+        ],
+        "other": [
+            "SCNet Large",
+            11.38150603539706
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            8.564573423723932
+        ],
+        "bass": [
+            "SCNet Large",
+            16.753541445597087
+        ],
+        "drums": [
+            "SCNet Large",
+            7.788840722366119
+        ],
+        "other": [
+            "SCNet Large",
+            13.013980597044366
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            14.87050982282563
+        ],
+        "bass": [
+            "SCNet Large",
+            16.56555237400458
+        ],
+        "drums": [
+            "SCNet Large",
+            14.764725971319312
+        ],
+        "other": [
+            "SCNet Large",
+            9.22942893097845
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            19.33484111901995
+        ],
+        "bass": [
+            "SCNet Large",
+            14.207578931329486
+        ],
+        "drums": [
+            "SCNet Large",
+            14.456344577614434
+        ],
+        "other": [
+            "SCNet Large",
+            14.26201090615833
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            13.530701933006915
+        ],
+        "bass": [
+            "SCNet Large",
+            8.55059137017078
+        ],
+        "drums": [
+            "SCNet Large",
+            10.473257290744268
+        ],
+        "other": [
+            "SCNet Large",
+            10.321277620537593
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.385106342642157
+        ],
+        "bass": [
+            "SCNet Large",
+            14.105212493896545
+        ],
+        "drums": [
+            "SCNet Large",
+            21.47312794365613
+        ],
+        "other": [
+            "SCNet Large",
+            7.439244247037458
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            12.55758004174172
+        ],
+        "bass": [
+            "SCNet Large",
+            21.27474674988553
+        ],
+        "drums": [
+            "SCNet Large",
+            16.857836414456347
+        ],
+        "other": [
+            "SCNet Large",
+            11.997900269704381
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            18.15673538462136
+        ],
+        "bass": [
+            "SCNet Large",
+            23.52329534491964
+        ],
+        "drums": [
+            "SCNet Large",
+            18.19719610988509
+        ],
+        "other": [
+            "SCNet Large",
+            17.075282219766144
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.15724436911831
+        ],
+        "bass": [
+            "SCNet Large",
+            14.785024556189356
+        ],
+        "drums": [
+            "SCNet Large",
+            9.9538088568237
+        ],
+        "other": [
+            "SCNet Large",
+            6.388396387727109
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.99758703943581
+        ],
+        "bass": [
+            "SCNet Large",
+            15.368565908453034
+        ],
+        "drums": [
+            "SCNet Large",
+            9.725622465663118
+        ],
+        "other": [
+            "SCNet Large",
+            13.065170321477042
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.702354855450608
+        ],
+        "bass": [
+            "SCNet Large",
+            10.80709219868157
+        ],
+        "drums": [
+            "SCNet Large",
+            8.783600869074613
+        ],
+        "other": [
+            "SCNet Large",
+            6.3178939429537
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.623990957140933
+        ],
+        "bass": [
+            "SCNet Large",
+            16.19614466808318
+        ],
+        "drums": [
+            "SCNet Large",
+            4.67348676499185
+        ],
+        "other": [
+            "SCNet Large",
+            11.189676556773511
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            14.906286002835023
+        ],
+        "bass": [
+            "SCNet Large",
+            17.338249523075216
+        ],
+        "drums": [
+            "SCNet Large",
+            11.224175850116666
+        ],
+        "other": [
+            "SCNet Large",
+            12.116740644064638
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            17.210391920622484
+        ],
+        "bass": [
+            "SCNet Large",
+            13.690453322808638
+        ],
+        "drums": [
+            "SCNet Large",
+            18.545637141144013
+        ],
+        "other": [
+            "SCNet Large",
+            12.42212061257016
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.564857170863906
+        ],
+        "bass": [
+            "SCNet Large",
+            16.399596613642466
+        ],
+        "drums": [
+            "SCNet Large",
+            10.857418714336703
+        ],
+        "other": [
+            "SCNet Large",
+            13.936001518163103
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            20.96272451860311
+        ],
+        "bass": [
+            "SCNet Large",
+            12.282507676339042
+        ],
+        "drums": [
+            "SCNet Large",
+            13.154654794536501
+        ],
+        "other": [
+            "SCNet Large",
+            17.369234504324545
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.355184834033253
+        ],
+        "bass": [
+            "SCNet Large",
+            14.288006633756169
+        ],
+        "drums": [
+            "SCNet Large",
+            15.925623214627446
+        ],
+        "other": [
+            "SCNet Large",
+            11.904593985310603
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            19.287509865874398
+        ],
+        "bass": [
+            "SCNet Large",
+            15.651352357484908
+        ],
+        "drums": [
+            "SCNet Large",
+            18.289955634881174
+        ],
+        "other": [
+            "SCNet Large",
+            13.012250204471732
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.311689021561975
+        ],
+        "bass": [
+            "SCNet Large",
+            10.487299560276305
+        ],
+        "drums": [
+            "SCNet Large",
+            14.808661813198123
+        ],
+        "other": [
+            "SCNet Large",
+            10.004403618300694
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.338031458542535
+        ],
+        "bass": [
+            "SCNet Large",
+            11.284040363357871
+        ],
+        "drums": [
+            "SCNet Large",
+            14.354570485109743
+        ],
+        "other": [
+            "SCNet Large",
+            9.396476085709832
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.408489806870298
+        ],
+        "bass": [
+            "SCNet Large",
+            9.668581222714906
+        ],
+        "drums": [
+            "SCNet Large",
+            12.690029456233997
+        ],
+        "other": [
+            "SCNet Large",
+            8.657344410054105
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.493396533136266
+        ],
+        "bass": [
+            "SCNet Large",
+            21.979790729263936
+        ],
+        "drums": [
+            "SCNet Large",
+            9.286985412255461
+        ],
+        "other": [
+            "SCNet Large",
+            12.724593924858688
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.848389266736879
+        ],
+        "bass": [
+            "SCNet Large",
+            20.765256499522696
+        ],
+        "drums": [
+            "SCNet Large",
+            15.45288276620592
+        ],
+        "other": [
+            "SCNet Large",
+            9.499012748245441
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            12.238056020400538
+        ],
+        "bass": [
+            "SCNet Large",
+            16.346578401524262
+        ],
+        "drums": [
+            "SCNet Large",
+            11.585652405874407
+        ],
+        "other": [
+            "SCNet Large",
+            5.641502461513831
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            11.10448598819627
+        ],
+        "bass": [
+            "SCNet Large",
+            25.66409876605475
+        ],
+        "drums": [
+            "SCNet Large",
+            11.564145104219817
+        ],
+        "other": [
+            "SCNet Large",
+            14.952911641902205
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            18.517172502403966
+        ],
+        "bass": [
+            "SCNet Large",
+            19.532412087721077
+        ],
+        "drums": [
+            "SCNet Large",
+            6.741359766220235
+        ],
+        "other": [
+            "SCNet Large",
+            15.92213778611108
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.550285294189472
+        ],
+        "bass": [
+            "SCNet Large",
+            15.987331669187963
+        ],
+        "drums": [
+            "SCNet Large",
+            12.567347778294465
+        ],
+        "other": [
+            "SCNet Large",
+            6.782918042769915
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.677228600497756
+        ],
+        "bass": [
+            "SCNet Large",
+            12.39125762039098
+        ],
+        "drums": [
+            "SCNet Large",
+            9.940581731530653
+        ],
+        "other": [
+            "SCNet Large",
+            11.659664718612659
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            17.38272039145742
+        ],
+        "bass": [
+            "SCNet Large",
+            16.252909529624862
+        ],
+        "drums": [
+            "SCNet Large",
+            17.032607811010042
+        ],
+        "other": [
+            "SCNet Large",
+            11.237846578083692
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            15.519092370682444
+        ],
+        "bass": [
+            "SCNet Large",
+            15.49534281616944
+        ],
+        "drums": [
+            "SCNet Large",
+            15.460347369590128
+        ],
+        "other": [
+            "SCNet Large",
+            10.58100807259005
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.291849136477637
+        ],
+        "bass": [
+            "SCNet Large",
+            12.028209731720352
+        ],
+        "drums": [
+            "SCNet Large",
+            12.341377920917154
+        ],
+        "other": [
+            "SCNet Large",
+            9.926438263517557
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            17.522636363077446
+        ],
+        "bass": [
+            "SCNet Large",
+            16.265328968415165
+        ],
+        "drums": [
+            "SCNet Large",
+            18.452168736172503
+        ],
+        "other": [
+            "SCNet Large",
+            9.962946539498937
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            19.9765774938397
+        ],
+        "bass": [
+            "SCNet Large",
+            16.783058130309442
+        ],
+        "drums": [
+            "SCNet Large",
+            17.47733228151172
+        ],
+        "other": [
+            "SCNet Large",
+            11.530021310292991
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            17.960450886392895
+        ],
+        "bass": [
+            "SCNet Large",
+            15.669142052632639
+        ],
+        "drums": [
+            "SCNet Large",
+            16.510481635297765
+        ],
+        "other": [
+            "SCNet Large",
+            10.03594192381188
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            21.03454410546736
+        ],
+        "bass": [
+            "SCNet Large",
+            16.80641172599724
+        ],
+        "drums": [
+            "SCNet Large",
+            14.847799818131065
+        ],
+        "other": [
+            "SCNet Large",
+            10.34695368839936
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.45234226698561
+        ],
+        "bass": [
+            "SCNet Large",
+            6.086558772712892
+        ],
+        "drums": [
+            "SCNet Large",
+            16.012797179890562
+        ],
+        "other": [
+            "SCNet Large",
+            7.669103286752186
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            15.124758185522651
+        ],
+        "bass": [
+            "SCNet Large",
+            17.365016077270745
+        ],
+        "drums": [
+            "SCNet Large",
+            16.77557871957559
+        ],
+        "other": [
+            "SCNet Large",
+            8.253440081729606
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.22711873120803
+        ],
+        "bass": [
+            "BSRoformer Bass",
+            12.235894230305544
+        ],
+        "drums": [
+            "BSRoformer Drums",
+            11.505579583609588
+        ],
+        "other": [
+            "SCNet Large",
+            4.305970330461879
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            20.39972264640561
+        ],
+        "bass": [
+            "SCNet Large",
+            21.47300013378842
+        ],
+        "drums": [
+            "SCNet Large",
+            20.32316366676108
+        ],
+        "other": [
+            "SCNet Large",
+            9.324676694556155
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            15.62003046517333
+        ],
+        "bass": [
+            "SCNet Large",
+            14.720638708597347
+        ],
+        "drums": [
+            "SCNet Large",
+            11.692681374151233
+        ],
+        "other": [
+            "SCNet Large",
+            10.058491646927529
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            16.60797179574162
+        ],
+        "bass": [
+            "SCNet Large",
+            13.398902194304068
+        ],
+        "drums": [
+            "SCNet Large",
+            15.010495415976548
+        ],
+        "other": [
+            "SCNet Large",
+            11.486579320497352
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.051674069883498
+        ],
+        "bass": [
+            "SCNet Large",
+            14.724713445314945
+        ],
+        "drums": [
+            "SCNet Large",
+            11.436741906514388
+        ],
+        "other": [
+            "SCNet Large",
+            9.842365700419327
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.416262523541047
+        ],
+        "bass": [
+            "SCNet Large",
+            10.853232797454215
+        ],
+        "drums": [
+            "SCNet Large",
+            9.997257229846513
+        ],
+        "other": [
+            "SCNet Large",
+            10.865951817422623
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            16.41461055400256
+        ],
+        "bass": [
+            "SCNet Large",
+            14.131493282390382
+        ],
+        "drums": [
+            "SCNet Large",
+            16.70568636985508
+        ],
+        "other": [
+            "SCNet Large",
+            13.460172109420888
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            17.230523409845976
+        ],
+        "bass": [
+            "SCNet Large",
+            14.055289526531848
+        ],
+        "drums": [
+            "SCNet Large",
+            18.12360441283751
+        ],
+        "other": [
+            "SCNet Large",
+            14.219104207675272
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.293428949802303
+        ],
+        "bass": [
+            "SCNet Large",
+            7.539975839106524
+        ],
+        "drums": [
+            "SCNet Large",
+            15.767540603155798
+        ],
+        "other": [
+            "SCNet Large",
+            10.270616181038028
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.693318412657009
+        ],
+        "bass": [
+            "SCNet Large",
+            12.381691039349125
+        ],
+        "drums": [
+            "SCNet Large",
+            10.07826248974959
+        ],
+        "other": [
+            "SCNet Large",
+            12.634326494534987
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            9.08348475032545
+        ],
+        "bass": [
+            "SCNet Large",
+            12.322942692407683
+        ],
+        "drums": [
+            "SCNet Large",
+            10.532213153401802
+        ],
+        "other": [
+            "SCNet Large",
+            6.638018172686904
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            9.324219752464506
+        ],
+        "bass": [
+            "SCNet Large",
+            18.94804567557637
+        ],
+        "drums": [
+            "SCNet Large",
+            9.658641913237503
+        ],
+        "other": [
+            "SCNet Large",
+            13.453632172259693
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.952222283442046
+        ],
+        "bass": [
+            "SCNet Large",
+            22.722907586326716
+        ],
+        "drums": [
+            "SCNet Large",
+            19.180134802045142
+        ],
+        "other": [
+            "SCNet Large",
+            13.228141565356816
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            15.05301081972964
+        ],
+        "bass": [
+            "SCNet Large",
+            15.436821481199756
+        ],
+        "drums": [
+            "SCNet Large",
+            18.48137581838619
+        ],
+        "other": [
+            "SCNet Large",
+            12.90750204964387
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.059899332520402
+        ],
+        "bass": [
+            "SCNet Large",
+            19.714313451915004
+        ],
+        "drums": [
+            "SCNet Large",
+            8.068835644140059
+        ],
+        "other": [
+            "SCNet Large",
+            12.43063669656733
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            11.725189112389028
+        ],
+        "bass": [
+            "SCNet Large",
+            9.643683539412244
+        ],
+        "drums": [
+            "SCNet Large",
+            13.145057225974302
+        ],
+        "other": [
+            "SCNet Large",
+            10.659889860499668
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            17.001735134116466
+        ],
+        "bass": [
+            "SCNet Large",
+            16.91975258074709
+        ],
+        "drums": [
+            "SCNet Large",
+            14.645520094917067
+        ],
+        "other": [
+            "SCNet Large",
+            5.894809367882875
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            8.937376726035602
+        ],
+        "bass": [
+            "SCNet Large",
+            15.924547078592513
+        ],
+        "drums": [
+            "SCNet Large",
+            10.52142790201122
+        ],
+        "other": [
+            "SCNet Large",
+            10.748819467131764
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            13.158010694083062
+        ],
+        "bass": [
+            "SCNet Large",
+            11.247601552323026
+        ],
+        "drums": [
+            "SCNet Large",
+            15.377104593593407
+        ],
+        "other": [
+            "SCNet Large",
+            13.63608947131834
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            9.919824023976984
+        ],
+        "bass": [
+            "SCNet Large",
+            11.236446081373376
+        ],
+        "drums": [
+            "SCNet Large",
+            11.26749384621506
+        ],
+        "other": [
+            "SCNet Large",
+            9.959281492261487
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            9.04609366101514
+        ],
+        "bass": [
+            "SCNet Large",
+            10.704819929271629
+        ],
+        "drums": [
+            "SCNet Large",
+            8.04614147876335
+        ],
+        "other": [
+            "SCNet Large",
+            10.225376338741562
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.957305894614546
+        ],
+        "bass": [
+            "SCNet Large",
+            1.2378367269126884
+        ],
+        "drums": [
+            "SCNet Large",
+            5.874649083326652
+        ],
+        "other": [
+            "SCNet Large",
+            14.750499575923882
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            14.7591802867983
+        ],
+        "bass": [
+            "SCNet Large",
+            20.357620287368796
+        ],
+        "drums": [
+            "SCNet Large",
+            14.903935723101968
+        ],
+        "other": [
+            "SCNet Large",
+            13.414305821669238
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.515614811126417
+        ],
+        "bass": [
+            "SCNet Large",
+            15.633132278277698
+        ],
+        "drums": [
+            "SCNet Large",
+            10.813007510182022
+        ],
+        "other": [
+            "SCNet Large",
+            6.948597511780374
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.888088875174837
+        ],
+        "bass": [
+            "SCNet Large",
+            10.525227905347771
+        ],
+        "drums": [
+            "SCNet Large",
+            10.395946799239066
+        ],
+        "other": [
+            "SCNet Large",
+            8.131475840124807
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            17.222718249054694
+        ],
+        "bass": [
+            "SCNet Large",
+            11.29680790027468
+        ],
+        "drums": [
+            "SCNet Large",
+            14.489552444531363
+        ],
+        "other": [
+            "SCNet Large",
+            10.74427916743317
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            11.355692854190414
+        ],
+        "bass": [
+            "SCNet Large",
+            12.101289624496474
+        ],
+        "drums": [
+            "SCNet Large",
+            8.364507836190999
+        ],
+        "other": [
+            "SCNet Large",
+            11.18189969582396
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            6.221098141800612
+        ],
+        "bass": [
+            "SCNet Large",
+            9.400652924845629
+        ],
+        "drums": [
+            "SCNet Large",
+            8.948649930363374
+        ],
+        "other": [
+            "SCNet Large",
+            9.422450660736683
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            10.212882611256017
+        ],
+        "bass": [
+            "SCNet Large",
+            10.467158111580066
+        ],
+        "drums": [
+            "SCNet Large",
+            10.232747445424744
+        ],
+        "other": [
+            "SCNet Large",
+            9.672696399236932
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            7.311698891062641
+        ],
+        "bass": [
+            "SCNet Large",
+            4.747175316289752
+        ],
+        "drums": [
+            "SCNet Large",
+            10.505370819275248
+        ],
+        "other": [
+            "SCNet Large",
+            11.60767148987487
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            13.248135691942188
+        ],
+        "bass": [
+            "SCNet Large",
+            16.55010017192838
+        ],
+        "drums": [
+            "SCNet Large",
+            16.350127201590485
+        ],
+        "other": [
+            "SCNet Large",
+            11.989410033270822
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            12.921081505598305
+        ],
+        "bass": [
+            "SCNet Large",
+            12.92457300223467
+        ],
+        "drums": [
+            "SCNet Large",
+            17.9148290370609
+        ],
+        "other": [
+            "SCNet Large",
+            6.053716536461212
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            9.231076504638937
+        ],
+        "bass": [
+            "SCNet Large",
+            7.8693301799591975
+        ],
+        "drums": [
+            "SCNet Large",
+            9.695030461925418
+        ],
+        "other": [
+            "SCNet Large",
+            8.877789716042175
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            5.736596198900501
+        ],
+        "bass": [
+            "SCNet Large",
+            4.268275315188965
+        ],
+        "drums": [
+            "SCNet Large",
+            10.73768179376959
+        ],
+        "other": [
+            "SCNet Large",
+            9.07625283511319
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            13.110427461882782
+        ],
+        "bass": [
+            "SCNet Large",
+            16.134849806905265
+        ],
+        "drums": [
+            "SCNet Large",
+            13.751045593233135
+        ],
+        "other": [
+            "SCNet Large",
+            8.49921773684208
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.37003855325359
+        ],
+        "bass": [
+            "SCNet Large",
+            15.954244810337263
+        ],
+        "drums": [
+            "SCNet Large",
+            10.423673335928283
+        ],
+        "other": [
+            "SCNet Large",
+            11.562437448252288
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            12.994192576936022
+        ],
+        "bass": [
+            "SCNet Large",
+            16.525527182077173
+        ],
+        "drums": [
+            "SCNet Large",
+            12.47116144744374
+        ],
+        "other": [
+            "SCNet Large",
+            8.989159693169196
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.42131543245841
+        ],
+        "bass": [
+            "SCNet Large",
+            -0.8300150872261318
+        ],
+        "drums": [
+            "SCNet",
+            9.242078397969868
+        ],
+        "other": [
+            "SCNet Large",
+            -4.30750105265433
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.56227475856208
+        ],
+        "bass": [
+            "SCNet Large",
+            11.34555561717638
+        ],
+        "drums": [
+            "SCNet Large",
+            6.453402149823617
+        ],
+        "other": [
+            "SCNet Large",
+            3.889263048598557
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.69068381294114
+        ],
+        "bass": [
+            "SCNet Large",
+            10.031112642170271
+        ],
+        "drums": [
+            "SCNet Large",
+            8.172626015407715
+        ],
+        "other": [
+            "SCNet Large",
+            9.092953111536477
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            17.773927382210395
+        ],
+        "bass": [
+            "BSRoformer Bass",
+            8.44523274646518
+        ],
+        "drums": [
+            "SCNet Large",
+            5.071141356058272
+        ],
+        "other": [
+            "SCNet",
+            0.6114393649744341
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.030562434903283
+        ],
+        "bass": [
+            "SCNet Large",
+            10.699586032552823
+        ],
+        "drums": [
+            "SCNet Large",
+            13.194834239618132
+        ],
+        "other": [
+            "SCNet Large",
+            7.264263027840727
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            15.014795033364432
+        ],
+        "bass": [
+            "SCNet Large",
+            14.12877484632308
+        ],
+        "drums": [
+            "SCNet Large",
+            11.432302572136845
+        ],
+        "other": [
+            "SCNet Large",
+            7.900341715201118
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.374297278003107
+        ],
+        "bass": [
+            "SCNet Large",
+            12.709691836860305
+        ],
+        "drums": [
+            "SCNet Large",
+            10.113365966828614
+        ],
+        "other": [
+            "SCNet Large",
+            7.1293303969371085
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.619269015556704
+        ],
+        "bass": [
+            "SCNet Large",
+            10.219111057888778
+        ],
+        "drums": [
+            "SCNet Large",
+            8.420661731810355
+        ],
+        "other": [
+            "SCNet Large",
+            7.648145094631488
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            9.14046920247794
+        ],
+        "bass": [
+            "SCNet Large",
+            11.78488753373999
+        ],
+        "drums": [
+            "SCNet Large",
+            15.038641918230653
+        ],
+        "other": [
+            "SCNet Large",
+            7.77180296963977
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.166358532086488
+        ],
+        "bass": [
+            "SCNet Large",
+            3.4833518799551886
+        ],
+        "drums": [
+            "SCNet Large",
+            8.684959995721481
+        ],
+        "other": [
+            "SCNet Large",
+            7.993227402649631
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.970483846769842
+        ],
+        "bass": [
+            "SCNet Large",
+            6.619354642734441
+        ],
+        "drums": [
+            "SCNet Large",
+            15.510206666271934
+        ],
+        "other": [
+            "SCNet Large",
+            6.489488446275806
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            7.7832884782194025
+        ],
+        "bass": [
+            "SCNet",
+            5.087646166719408
+        ],
+        "drums": [
+            "SCNet Large",
+            5.613394824227828
+        ],
+        "other": [
+            "SCNet Large",
+            1.410356144563996
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            18.474313034447768
+        ],
+        "bass": [
+            "SCNet Large",
+            11.964484914172992
+        ],
+        "drums": [
+            "SCNet",
+            14.447675253015698
+        ],
+        "other": [
+            "SCNet Large",
+            12.614642186783636
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            9.807144406417335
+        ],
+        "bass": [
+            "SCNet Large",
+            7.727890815663172
+        ],
+        "drums": [
+            "SCNet Large",
+            13.117937193742243
+        ],
+        "other": [
+            "SCNet Large",
+            6.523891538247534
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.083201223413889
+        ],
+        "bass": [
+            "SCNet Large",
+            13.803547213615113
+        ],
+        "drums": [
+            "SCNet Large",
+            12.510145489939566
+        ],
+        "other": [
+            "SCNet Large",
+            6.912571357888959
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            6.950276938982323
+        ],
+        "bass": [
+            "SCNet Large",
+            3.758797788049624
+        ],
+        "drums": [
+            "SCNet Large",
+            9.809805746324619
+        ],
+        "other": [
+            "SCNet Large",
+            5.017747965556426
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            8.498660270064265
+        ],
+        "bass": [
+            "SCNet",
+            -0.5614809514366776
+        ],
+        "drums": [
+            "SCNet Large",
+            7.1672010701394875
+        ],
+        "other": [
+            "SCNet",
+            4.930652254486238
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.540026390268794
+        ],
+        "bass": [
+            "SCNet Large",
+            7.2514658492741235
+        ],
+        "drums": [
+            "SCNet Large",
+            11.777513463067104
+        ],
+        "other": [
+            "SCNet Large",
+            6.799854397579869
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.131218343978025
+        ],
+        "bass": [
+            "SCNet Large",
+            3.5911691141235065
+        ],
+        "drums": [
+            "SCNet Large",
+            16.023151763149617
+        ],
+        "other": [
+            "SCNet Large",
+            7.995652419507929
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            17.94196119573699
+        ],
+        "bass": [
+            "SCNet Large",
+            17.42635456766002
+        ],
+        "drums": [
+            "SCNet Large",
+            -3.3286338140259337
+        ],
+        "other": [
+            "SCNet",
+            2.9936662670053584
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.86541482280017
+        ],
+        "bass": [
+            "SCNet Large",
+            11.109338976221792
+        ],
+        "drums": [
+            "SCNet Large",
+            11.201267924241138
+        ],
+        "other": [
+            "SCNet Large",
+            11.199217436124494
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            18.75535356737807
+        ],
+        "bass": [
+            "SCNet Large",
+            11.857667876904642
+        ],
+        "drums": [
+            "SCNet Large",
+            9.957620800352556
+        ],
+        "other": [
+            "SCNet Large",
+            9.551769379487222
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.963166969283003
+        ],
+        "bass": [
+            "SCNet Large",
+            13.926748304319014
+        ],
+        "drums": [
+            "SCNet Large",
+            12.686398780236281
+        ],
+        "other": [
+            "SCNet Large",
+            8.486404555454623
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.76408477331841
+        ],
+        "bass": [
+            "SCNet Large",
+            9.79014059875071
+        ],
+        "drums": [
+            "SCNet Large",
+            12.845598096615271
+        ],
+        "other": [
+            "SCNet Large",
+            7.953410890175686
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            10.6021067562651
+        ],
+        "bass": [
+            "SCNet Large",
+            13.737867071443064
+        ],
+        "drums": [
+            "SCNet Large",
+            11.392196652473363
+        ],
+        "other": [
+            "SCNet Large",
+            11.966319766645672
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            15.421051171703539
+        ],
+        "bass": [
+            "SCNet Large",
+            5.315350866388997
+        ],
+        "drums": [
+            "SCNet Large",
+            16.568666783352416
+        ],
+        "other": [
+            "SCNet Large",
+            7.689415519493908
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            13.002907847591164
+        ],
+        "bass": [
+            "SCNet Large",
+            9.526040468150349
+        ],
+        "drums": [
+            "SCNet Large",
+            15.094181583040363
+        ],
+        "other": [
+            "SCNet Large",
+            9.976184895858607
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            4.410935075537398
+        ],
+        "bass": [
+            "BSRoformer Bass",
+            8.921962236478025
+        ],
+        "drums": [
+            "BSRoformer Drums",
+            15.554337519107317
+        ],
+        "other": [
+            "SCNet Large",
+            10.87945982173716
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            -0.5549852898565114
+        ],
+        "bass": [
+            "HTDemucs",
+            -0.44494830685916564
+        ],
+        "drums": [
+            "SCNet",
+            8.063394800694088
+        ],
+        "other": [
+            "HTDemucs",
+            -3.891380256053258
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.48825600668296
+        ],
+        "bass": [
+            "SCNet",
+            9.016958046892874
+        ],
+        "drums": [
+            "SCNet",
+            8.711411778453265
+        ],
+        "other": [
+            "SCNet",
+            0.2740408132628679
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            7.69014947126697
+        ],
+        "bass": [
+            "SCNet Large",
+            9.709516455623111
+        ],
+        "drums": [
+            "SCNet Large",
+            9.909742945959612
+        ],
+        "other": [
+            "SCNet Large",
+            6.164646716416718
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            18.48433982608586
+        ],
+        "bass": [
+            "SCNet Large",
+            13.33601979707137
+        ],
+        "drums": [
+            "SCNet Large",
+            5.6804985314089675
+        ],
+        "other": [
+            "SCNet Large",
+            10.325106357792466
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.237638390549469
+        ],
+        "bass": [
+            "SCNet Large",
+            6.19453170314409
+        ],
+        "drums": [
+            "SCNet Large",
+            7.963623892680709
+        ],
+        "other": [
+            "SCNet Large",
+            10.585395845507273
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.190987841691976
+        ],
+        "bass": [
+            "SCNet Large",
+            13.151658823407544
+        ],
+        "drums": [
+            "SCNet Large",
+            10.628362902902978
+        ],
+        "other": [
+            "SCNet Large",
+            9.319056486065321
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            16.274218107146357
+        ],
+        "bass": [
+            "SCNet Large",
+            14.34673601910205
+        ],
+        "drums": [
+            "SCNet Large",
+            17.016266759204505
+        ],
+        "other": [
+            "SCNet Large",
+            4.8705986773529215
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.129333886549452
+        ],
+        "bass": [
+            "SCNet Large",
+            2.9706908888869914
+        ],
+        "drums": [
+            "SCNet Large",
+            6.3970050310584465
+        ],
+        "other": [
+            "SCNet Large",
+            6.422782442205296
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            0.4108723256287666
+        ],
+        "bass": [
+            "SCNet",
+            15.455640609692946
+        ],
+        "drums": [
+            "SCNet Large",
+            13.927025370808577
+        ],
+        "other": [
+            "SCNet Large",
+            4.2589208941113235
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.22116157253916
+        ],
+        "bass": [
+            "HTDemucs",
+            13.111359877756934
+        ],
+        "drums": [
+            "SCNet Large",
+            13.873019201898572
+        ],
+        "other": [
+            "SCNet Large",
+            9.274645512058479
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.193382470073509
+        ],
+        "bass": [
+            "SCNet Large",
+            23.515719718366697
+        ],
+        "drums": [
+            "SCNet Large",
+            12.453495878367924
+        ],
+        "other": [
+            "SCNet Large",
+            10.447752164356231
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.637857468171
+        ],
+        "bass": [
+            "SCNet Large",
+            5.555648273280129
+        ],
+        "drums": [
+            "SCNet",
+            12.326355304049489
+        ],
+        "other": [
+            "SCNet",
+            7.598449931815555
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            9.869990985879127
+        ],
+        "bass": [
+            "SCNet",
+            5.161906793404466
+        ],
+        "drums": [
+            "SCNet Large",
+            10.191203705993239
+        ],
+        "other": [
+            "SCNet",
+            1.465359021165091
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            7.26220117099915
+        ],
+        "bass": [
+            "SCNet Large",
+            7.362314418076636
+        ],
+        "drums": [
+            "SCNet Large",
+            11.351975565620139
+        ],
+        "other": [
+            "SCNet Large",
+            4.52387441040706
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.373571973971764
+        ],
+        "bass": [
+            "SCNet Large",
+            11.066885706481045
+        ],
+        "drums": [
+            "SCNet Large",
+            11.29032659442169
+        ],
+        "other": [
+            "SCNet Large",
+            9.43911522170395
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            14.727157675312814
+        ],
+        "bass": [
+            "SCNet",
+            12.360292469879404
+        ],
+        "drums": [
+            "SCNet Large",
+            14.571970683409123
+        ],
+        "other": [
+            "SCNet",
+            7.99600748388991
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            15.76904193930565
+        ],
+        "bass": [
+            "SCNet Large",
+            10.67039911362837
+        ],
+        "drums": [
+            "SCNet Large",
+            10.827503334298674
+        ],
+        "other": [
+            "SCNet Large",
+            3.201615368146753
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            5.293548181440004
+        ],
+        "bass": [
+            "SCNet Large",
+            3.3587860027661973
+        ],
+        "drums": [
+            "SCNet Large",
+            5.340055775772723
+        ],
+        "other": [
+            "SCNet Large",
+            9.258131721217401
+        ]
+    },
+    {
+        "vocals": [
+            "SCNet Large",
+            14.61899888320989
+        ],
+        "bass": [
+            "SCNet Large",
+            9.288684085715035
+        ],
+        "drums": [
+            "SCNet Large",
+            18.616761664520848
+        ],
+        "other": [
+            "SCNet Large",
+            6.567297077500715
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            12.005943353392896
+        ],
+        "bass": [
+            "SCNet Large",
+            16.427811577736772
+        ],
+        "drums": [
+            "SCNet Large",
+            8.728803417281648
+        ],
+        "other": [
+            "SCNet Large",
+            4.875370365090842
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            7.9085426745593255
+        ],
+        "bass": [
+            "SCNet Large",
+            3.590308161588025
+        ],
+        "drums": [
+            "SCNet Large",
+            12.479003633904984
+        ],
+        "other": [
+            "SCNet Large",
+            9.229854040233896
+        ]
+    },
+    {
+        "vocals": [
+            "MelBandRoformer Vocals",
+            11.50606974260815
+        ],
+        "bass": [
+            "SCNet Large",
+            2.44670551143653
+        ],
+        "drums": [
+            "SCNet Large",
+            10.92431828486121
+        ],
+        "other": [
+            "SCNet Large",
+            7.649693498423506
+        ]
+    }
+]

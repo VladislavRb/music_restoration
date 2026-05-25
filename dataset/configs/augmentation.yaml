@@ -1,0 +1,126 @@
+strategy:
+  spoil_track_then_split_prob: 0.5
+  spoil_stems_prob: 0.3
+  clr_spoil_track_then_split_prob: 0.05
+  clr_spoil_stems_prob: 0.13
+  clr_shuffle_chunks: 0.02
+
+  safe_spoil_track_then_split_prob: 0.6
+
+  unique_noises_prob: 0.6
+  noise_n_probs:
+    - prob: 0.3
+      n: 1
+    - prob: 0.4
+      n: 2
+    - prob: 0.3
+      n: 3
+
+  safe_spoil:
+    mix_c: 0.7
+    noise_c: 0.3
+
+  small_track_duration: 30
+  medium_track_duration: 180
+
+  small_track_n_chunks:
+    min: 5
+    max: 30
+  medium_track_n_chunks:
+    min: 40
+    max: 100
+  large_track_n_chunks:
+    min: 50
+    max: 200
+
+noise:
+  white_noise:
+    amplitude:
+      min: 0.005
+      max: 0.06
+
+  pink_noise:
+    amplitude:
+      min: 0.015
+      max: 0.15
+
+  electrical_background_noise:
+    amplitude:
+      min: 0.01
+      max: 0.2
+
+  office_background_noise:
+    amplitude:
+      min: 0.1
+      max: 0.75
+
+  street_background_noise:
+    amplitude:
+      min: 0.02
+      max: 0.12
+
+  vinyl_noise:
+    click_density:
+      min: 0.0015
+      max: 0.02
+    crackle_density:
+      min: 0.003
+      max: 0.05
+    amplitude:
+      min: 0.03
+      max: 0.4
+
+  tape_noise:
+    hum_amplitude:
+      min: 0.005
+      max: 0.06
+    wow_amplitude:
+      min: 0.001
+      max: 0.02
+    volume_variation:
+      min: 0.01
+      max: 0.12
+
+  interruptions:
+    drop_chance:
+      min: 0.3
+      max: 0.9
+
+  reverb_and_phase:
+    reverb_gain:
+      min: 0.2
+      max: 0.7
+    delay:
+      min: 10
+      max: 200
+    decay:
+      min: 0.4
+      max: 0.65
+    speed:
+      min: 0.2
+      max: 0.9
+    depth:
+      min: 0.4
+      max: 0.9
+
+  resonance_peaks:
+    frequency_peaks:
+      - [500, 1000, 2000]
+      - [250, 1000, 3000]
+      - [250, 750, 1500, 3500]
+      - [120, 250, 400, 800, 1600, 3200]
+
+  remove_frequencies:
+    removed_frequencies:
+      - [200, 300, 400]
+      - [1000, 1500, 1800]
+      - [4000, 5000, 6000]
+      - [60, 120, 180]
+
+  random_volume_fluctuations:
+    min_gain:
+      min: -17
+      max: -3
+    max_gain:
+      min: 3
+      max: 17

@@ -1,0 +1,378 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.14573722987967222,
+    "val_loss": 0.14989412603157773,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14989412603157773,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.1336456537343444,
+    "val_loss": 0.14584173614513918,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14584173614513918,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.1283125991410451,
+    "val_loss": 0.14349886722876676,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14349886722876676,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.12382900000853575,
+    "val_loss": 0.14265657437754908,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14265657437754908,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.12045160527233244,
+    "val_loss": 0.14052599497266763,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14052599497266763,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.11799383792341775,
+    "val_loss": 0.14182402518045495,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14052599497266763,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.115628798675857,
+    "val_loss": 0.14515676650949494,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14052599497266763,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.11330679142627977,
+    "val_loss": 0.14272645724164962,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.14052599497266763,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.1111273298145237,
+    "val_loss": 0.13999958388076425,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.10951644856481937,
+    "val_loss": 0.14060694173816454,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.1076795479882927,
+    "val_loss": 0.14072709534234198,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.10596938204730494,
+    "val_loss": 0.14234928696668891,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.10439874701366374,
+    "val_loss": 0.14084110312706422,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 0
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.10515366518155331,
+    "val_loss": 0.14095050199473025,
+    "learning_rate": 1e-05,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 1
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.10609237740335882,
+    "val_loss": 0.14147374160316833,
+    "learning_rate": 5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 1
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.10115075035730538,
+    "val_loss": 0.142483629272333,
+    "learning_rate": 5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 1
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.09919803564450237,
+    "val_loss": 0.14002534169931788,
+    "learning_rate": 5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 1
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.09808237045145582,
+    "val_loss": 0.1429464768865813,
+    "learning_rate": 5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 1
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.0969352442208896,
+    "val_loss": 0.14299542676029067,
+    "learning_rate": 5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 2
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.09625968301507128,
+    "val_loss": 0.14275185338588098,
+    "learning_rate": 5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 2
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.09535096084073853,
+    "val_loss": 0.14513783295429855,
+    "learning_rate": 2.5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 2
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.09280876543036698,
+    "val_loss": 0.1421852098917963,
+    "learning_rate": 2.5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 2
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.0918853955822631,
+    "val_loss": 0.14192934801641371,
+    "learning_rate": 2.5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 2
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.091287167307116,
+    "val_loss": 0.14178441061625702,
+    "learning_rate": 2.5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 3
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.09118687051145435,
+    "val_loss": 0.14321327124075892,
+    "learning_rate": 2.5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 3
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.09060553499968878,
+    "val_loss": 0.1455929417589309,
+    "learning_rate": 2.5e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 3
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.09012815082964508,
+    "val_loss": 0.14465733887469437,
+    "learning_rate": 1.25e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 3
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.08861239147456183,
+    "val_loss": 0.14293691117736193,
+    "learning_rate": 1.25e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 3
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.08797611447776313,
+    "val_loss": 0.14510001122418106,
+    "learning_rate": 1.25e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 4
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.0877705319447806,
+    "val_loss": 0.14564653200736305,
+    "learning_rate": 1.25e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 4
+  },
+  {
+    "epoch": 31,
+    "train_loss": 0.08742537470266394,
+    "val_loss": 0.14444722657557235,
+    "learning_rate": 1.25e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 4
+  },
+  {
+    "epoch": 32,
+    "train_loss": 0.08705239002350004,
+    "val_loss": 0.145330435931526,
+    "learning_rate": 1.25e-06,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 4
+  },
+  {
+    "epoch": 33,
+    "train_loss": 0.086753073475531,
+    "val_loss": 0.1436085263057816,
+    "learning_rate": 6.25e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 4
+  },
+  {
+    "epoch": 34,
+    "train_loss": 0.08587182412059843,
+    "val_loss": 0.14398293342512464,
+    "learning_rate": 6.25e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 5
+  },
+  {
+    "epoch": 35,
+    "train_loss": 0.08589960750917147,
+    "val_loss": 0.14432284194808956,
+    "learning_rate": 6.25e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 5
+  },
+  {
+    "epoch": 36,
+    "train_loss": 0.08564884433459537,
+    "val_loss": 0.14562828090746155,
+    "learning_rate": 6.25e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 5
+  },
+  {
+    "epoch": 37,
+    "train_loss": 0.08548427232474837,
+    "val_loss": 0.144422394972637,
+    "learning_rate": 6.25e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 5
+  },
+  {
+    "epoch": 38,
+    "train_loss": 0.08522936226056396,
+    "val_loss": 0.14549933940491147,
+    "learning_rate": 6.25e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 5
+  },
+  {
+    "epoch": 39,
+    "train_loss": 0.08509693458515911,
+    "val_loss": 0.14486629172707893,
+    "learning_rate": 3.125e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 40,
+    "train_loss": 0.0845038812944907,
+    "val_loss": 0.14505172101346767,
+    "learning_rate": 3.125e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 41,
+    "train_loss": 0.08432743771699433,
+    "val_loss": 0.14519259175598861,
+    "learning_rate": 3.125e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 42,
+    "train_loss": 0.0841674521588413,
+    "val_loss": 0.14529460317096796,
+    "learning_rate": 3.125e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 43,
+    "train_loss": 0.08405249295734052,
+    "val_loss": 0.14563665531341827,
+    "learning_rate": 3.125e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 44,
+    "train_loss": 0.0839512941299147,
+    "val_loss": 0.14560219396509255,
+    "learning_rate": 3.125e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 45,
+    "train_loss": 0.08386315884271359,
+    "val_loss": 0.14536259870808393,
+    "learning_rate": 1.5625e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 46,
+    "train_loss": 0.08352130002369776,
+    "val_loss": 0.14510883990578538,
+    "learning_rate": 1.5625e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  },
+  {
+    "epoch": 47,
+    "train_loss": 0.0834173438673546,
+    "val_loss": 0.14612663598135128,
+    "learning_rate": 1.5625e-07,
+    "best_val_loss_so_far": 0.13999958388076425,
+    "unfrozen_blocks": 6
+  }
+]
